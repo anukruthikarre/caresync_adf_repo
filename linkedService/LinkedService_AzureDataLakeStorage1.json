@@ -1,0 +1,10 @@
+{
+	"name": "LinkedService_AzureDataLakeStorage1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresync12.dfs.core.windows.net/"
+		}
+	}
+}
